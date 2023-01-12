@@ -1,7 +1,7 @@
  # **Engineering Exploration lab**
-## **_Assignement_1_**
 
 
+ _**Mentor: Shreyas Walvekar**_
 
 
 |s1.no|Name|Branch|Hobbies|Address|Photo|
@@ -12,5 +12,3 @@
 |4|Sachin M|Mechenical Engineering|cricket|belgaum|<img src="https://user-images.githubusercontent.com/120010206/206949640-a17bd34a-fac2-46e4-ab60-9cd2aa9201d9.png" height="100" width="100"/>|
 
 
-
-the Team_A7 wiki!
