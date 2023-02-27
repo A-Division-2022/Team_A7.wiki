@@ -48,8 +48,8 @@ THEREFORE T=0.0185424 * 1.5
 |---------------| 
 
 ## ADAPTOR SELECTION
-SL.NO|COMPONENTS|VOLTAGE|QUANTITY|C|TOTAL C|
------|----------|------|--------|-|-------|
+SL.NO|COMPONENTS|VOLTAGE|QUANTITY|C/A|TOTAL C/A|
+-----|----------|------|--------|---|---------|
 |1|SERVO MOTOR|5|1|650ma|650ma|
 |2|IR SENSOR|5|2|100ma|200ma|
 |3|AURDINO|5|1|400ma|400ma|
